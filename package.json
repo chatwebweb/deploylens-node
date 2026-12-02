@@ -1,0 +1,12 @@
+{
+  "name": "deploylens-node",
+  "version": "1.0.0",
+  "private": false,
+  "description": "零依赖的 Node.js PaaS 环境探针",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js"
+  },
+  "license": "MIT"
+}
